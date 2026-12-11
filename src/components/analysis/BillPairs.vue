@@ -1,10 +1,10 @@
 <script setup>
 import { computed, ref } from 'vue';
-import ChartCard from '../charts/ChartCard.vue';
+import ChartCard from '@/components/charts/ChartCard.vue';
 import BillPairDialog from './BillPairDialog.vue';
-import { detectTransferPairs, refundPairsOf, recordKeyOf, statusOf, pairKeyOf, splitPairKey } from '../../lib/pairs.js';
-import { sourceText } from '../../lib/sources.js';
-import { fmtDate, fmtMoney } from '../../utils/format.js';
+import { detectTransferPairs, refundPairsOf, recordKeyOf, statusOf, pairKeyOf, splitPairKey } from '@/lib/pairs.js';
+import { sourceText } from '@/lib/sources.js';
+import { fmtDate, fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   records: { type: Array, default: () => [] },

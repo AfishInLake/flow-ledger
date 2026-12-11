@@ -21,8 +21,8 @@
     "build": "vite build && node scripts/build-single.mjs",
     "build:dist": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test test/*.test.js",
-    "test:watch": "node --test --watch test/*.test.js"
+    "test": "node --import ./test/alias-register.mjs --test test/*.test.js",
+    "test:watch": "node --import ./test/alias-register.mjs --test --watch test/*.test.js"
   },
   "dependencies": {
     "echarts": "^6.1.0",

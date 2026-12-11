@@ -1,6 +1,6 @@
-import { exportRows } from '../lib/stats.js';
-import { buildXlsx } from '../lib/xlsx.js';
-import { fmtDateKey } from '../utils/format.js';
+import { exportRows } from '@/lib/stats.js';
+import { buildXlsx } from '@/lib/xlsx.js';
+import { fmtDateKey } from '@/utils/format.js';
 
 function fileBase(rows) {
   if (!rows.length) return '账单明细';

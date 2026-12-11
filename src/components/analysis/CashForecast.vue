@@ -1,9 +1,9 @@
 <script setup>
 import { computed } from 'vue';
-import ChartCard from '../charts/ChartCard.vue';
-import BaseChart from '../charts/BaseChart.vue';
-import { forecastOption, settlementOption } from '../../utils/chartOptions.js';
-import { fmtMoney } from '../../utils/format.js';
+import ChartCard from '@/components/charts/ChartCard.vue';
+import BaseChart from '@/components/charts/BaseChart.vue';
+import { forecastOption, settlementOption } from '@/utils/chartOptions.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   history: { type: Array, default: () => [] },

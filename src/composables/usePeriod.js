@@ -1,5 +1,5 @@
 import { computed, reactive } from 'vue';
-import { PERIODS, anchorOf, filterByPeriod, filterByRange, periodCaption, rangeOf } from '../lib/period.js';
+import { PERIODS, anchorOf, filterByPeriod, filterByRange, periodCaption, rangeOf } from '@/lib/period.js';
 
 // 两本账各记各的期间：在钱包里选「近 30 天」不该把银行卡也改成 30 天
 export function usePeriod(records, ledger) {

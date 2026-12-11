@@ -2,13 +2,13 @@
 import { computed } from 'vue';
 import MetricStrip from './MetricStrip.vue';
 import TodoList from './TodoList.vue';
-import TrendDaily from '../charts/TrendDaily.vue';
-import TrendMonthly from '../charts/TrendMonthly.vue';
-import BalanceTrend from '../charts/BalanceTrend.vue';
-import CategoryRanking from '../charts/CategoryRanking.vue';
-import EmptyState from '../feedback/EmptyState.vue';
-import { partialMonthLabel } from '../../lib/period.js';
-import { fmtMoney, fmtRecordTime } from '../../utils/format.js';
+import TrendDaily from '@/components/charts/TrendDaily.vue';
+import TrendMonthly from '@/components/charts/TrendMonthly.vue';
+import BalanceTrend from '@/components/charts/BalanceTrend.vue';
+import CategoryRanking from '@/components/charts/CategoryRanking.vue';
+import EmptyState from '@/components/feedback/EmptyState.vue';
+import { partialMonthLabel } from '@/lib/period.js';
+import { fmtMoney, fmtRecordTime } from '@/utils/format.js';
 
 const props = defineProps({
   isBank: { type: Boolean, default: false },

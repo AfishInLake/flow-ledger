@@ -1,7 +1,7 @@
 <script setup>
 import { computed } from 'vue';
 import ShareCell from './ShareCell.vue';
-import { fmtMoney } from '../../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   nameLabel: { type: String, default: '名称' },

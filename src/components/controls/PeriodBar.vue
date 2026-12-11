@@ -1,6 +1,6 @@
 <script setup>
 import { ref, watch } from 'vue';
-import { PERIODS } from '../../lib/period.js';
+import { PERIODS } from '@/lib/period.js';
 import ViewToggle from './ViewToggle.vue';
 
 const props = defineProps({

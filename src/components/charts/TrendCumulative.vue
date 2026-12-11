@@ -2,9 +2,9 @@
 import { computed } from 'vue';
 import ChartCard from './ChartCard.vue';
 import BaseChart from './BaseChart.vue';
-import EmptyState from '../feedback/EmptyState.vue';
-import { cumulativeOption } from '../../utils/chartOptions.js';
-import { fmtMoney } from '../../utils/format.js';
+import EmptyState from '@/components/feedback/EmptyState.vue';
+import { cumulativeOption } from '@/utils/chartOptions.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

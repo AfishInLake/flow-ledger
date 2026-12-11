@@ -1,8 +1,8 @@
 <script setup>
 import { computed } from 'vue';
 import ShareCell from './ShareCell.vue';
-import { partialMonthLabel } from '../../lib/period.js';
-import { fmtMoney } from '../../utils/format.js';
+import { partialMonthLabel } from '@/lib/period.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

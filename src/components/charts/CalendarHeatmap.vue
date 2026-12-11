@@ -1,11 +1,11 @@
 <script setup>
 import { computed } from 'vue';
-import StatsCard from '../layout/StatsCard.vue';
+import StatsCard from '@/components/layout/StatsCard.vue';
 import BaseChart from './BaseChart.vue';
-import RankTable from '../tables/RankTable.vue';
-import { calendarOption, HEAT_COLORS } from '../../utils/chartOptions.js';
-import { fmtMoney } from '../../utils/format.js';
-import { WEEKDAYS } from '../../lib/stats.js';
+import RankTable from '@/components/tables/RankTable.vue';
+import { calendarOption, HEAT_COLORS } from '@/utils/chartOptions.js';
+import { fmtMoney } from '@/utils/format.js';
+import { WEEKDAYS } from '@/lib/stats.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

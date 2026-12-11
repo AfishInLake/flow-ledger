@@ -1,10 +1,10 @@
 <script setup>
 import { computed } from 'vue';
-import StatsCard from '../layout/StatsCard.vue';
+import StatsCard from '@/components/layout/StatsCard.vue';
 import BaseChart from './BaseChart.vue';
-import RankTable from '../tables/RankTable.vue';
-import { hourOption } from '../../utils/chartOptions.js';
-import { fmtMoney } from '../../utils/format.js';
+import RankTable from '@/components/tables/RankTable.vue';
+import { hourOption } from '@/utils/chartOptions.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

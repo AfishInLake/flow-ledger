@@ -1,5 +1,5 @@
 import { computed, ref } from 'vue';
-import { filterRecords } from '../lib/stats.js';
+import { filterRecords } from '@/lib/stats.js';
 
 export function useFilters(records) {
   const keyword = ref('');

@@ -1,5 +1,5 @@
 <script setup>
-import { fmtMoney } from '../../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   count: { type: Number, default: 0 },

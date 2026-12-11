@@ -1,6 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue';
-import { fmtMoney } from '../../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 // 只做证据级粗配：列出同额、日期相近的钱包/银行记录，忽略只影响这份列表，不动统计。
 const props = defineProps({

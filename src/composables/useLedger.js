@@ -1,5 +1,5 @@
 import { computed, ref, watch } from 'vue';
-import { SOURCE_TEXT, ledgerOf, sourceText } from '../lib/sources.js';
+import { SOURCE_TEXT, ledgerOf, sourceText } from '@/lib/sources.js';
 
 const KEY = 'flow-ledger:ledger';
 

@@ -1,6 +1,6 @@
 import { computed, ref } from 'vue';
-import { normalizeOverrides, OVERRIDES_VERSION } from '../lib/overridesStore.js';
-import { normalizeCategory } from '../lib/taxonomy.js';
+import { normalizeOverrides, OVERRIDES_VERSION } from '@/lib/overridesStore.js';
+import { normalizeCategory } from '@/lib/taxonomy.js';
 
 const LS_KEY = 'flow-ledger:overrides';
 

@@ -1,7 +1,7 @@
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue';
-import { parseFile } from '../lib/detect.js';
-import { normalizeTable, mergeRecords } from '../lib/normalize.js';
-import { clearSnapshot, loadSnapshot, saveSnapshot } from '../lib/storage.js';
+import { parseFile } from '@/lib/detect.js';
+import { normalizeTable, mergeRecords } from '@/lib/normalize.js';
+import { clearSnapshot, loadSnapshot, saveSnapshot } from '@/lib/storage.js';
 
 export function useBills() {
   const groups = shallowRef([]);

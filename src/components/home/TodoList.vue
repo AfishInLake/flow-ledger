@@ -1,5 +1,5 @@
 <script setup>
-import { fmtMoney } from '../../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 defineProps({ items: { type: Array, default: () => [] } });
 const emit = defineEmits(['go']);

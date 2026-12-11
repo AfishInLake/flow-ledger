@@ -149,6 +149,7 @@ BILL_SAMPLES_DIR=~/bills BOC_PDF_PASSWORD='******' npm test
 ├── scripts/
 │   └── build-single.mjs  # 把 dist 内联成单个离线 HTML
 ├── .github/workflows/ci.yml
+├── jsconfig.json
 ├── vite.config.js
 └── index.html
 ```

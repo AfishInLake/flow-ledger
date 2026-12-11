@@ -1,7 +1,7 @@
 <script setup>
 import { computed } from 'vue';
-import { CATEGORIES } from '../../lib/rules.js';
-import { GROUP_BY_NAME } from '../../lib/taxonomy.js';
+import { CATEGORIES } from '@/lib/rules.js';
+import { GROUP_BY_NAME } from '@/lib/taxonomy.js';
 
 const props = defineProps({
   modelValue: { type: String, default: '其他' },

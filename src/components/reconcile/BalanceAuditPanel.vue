@@ -1,5 +1,5 @@
 <script setup>
-import { fmtMoney } from '../../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 // 银行流水自带联机余额，这里只把 auditBankBalance 的结论翻译成人话。
 // 每家银行各算一条余额链：不同卡的余额接不上，混在一起会全是假断点。

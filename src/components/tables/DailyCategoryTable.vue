@@ -1,6 +1,6 @@
 <script setup>
 import { computed } from 'vue';
-import { fmtMoney, fmtMoneyShort } from '../../utils/format.js';
+import { fmtMoney, fmtMoneyShort } from '@/utils/format.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

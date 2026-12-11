@@ -1,7 +1,7 @@
 // 下月现金流预测：从历史流水里认月租/工资这种「有节奏的固定项」，
 // 日常支出用中位数（抗一次性大额），再把未来 31 天逐日推一遍。
 // 回测时把同一个模型退到上月末，和上月每天的真实结算余额对一遍。
-import { round2 } from '../utils/format.js';
+import { round2 } from '@/utils/format.js';
 
 const DAY = 86400000;
 const FORECAST_DAYS = 31;

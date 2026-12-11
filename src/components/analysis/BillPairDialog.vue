@@ -1,9 +1,9 @@
 <script setup>
 import { computed, ref, watch } from 'vue';
-import { manualPairOf, recordKeyOf } from '../../lib/pairs.js';
-import { sourceText } from '../../lib/sources.js';
-import { fmtDate, fmtMoney } from '../../utils/format.js';
-import { useDialogA11y } from '../../composables/useDialogA11y.js';
+import { manualPairOf, recordKeyOf } from '@/lib/pairs.js';
+import { sourceText } from '@/lib/sources.js';
+import { fmtDate, fmtMoney } from '@/utils/format.js';
+import { useDialogA11y } from '@/composables/useDialogA11y.js';
 
 const props = defineProps({
   open: { type: Boolean, default: false },

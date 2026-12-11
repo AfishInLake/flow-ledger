@@ -1,6 +1,6 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
-import { initChart } from '../../lib/echarts.js';
+import { initChart } from '@/lib/echarts.js';
 
 const props = defineProps({
   option: { type: Object, required: true },

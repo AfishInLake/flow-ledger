@@ -1,6 +1,6 @@
 <script setup>
-import { fmtRecordTime, fmtMoney } from '../../utils/format.js';
-import { sourceText } from '../../lib/sources.js';
+import { fmtRecordTime, fmtMoney } from '@/utils/format.js';
+import { sourceText } from '@/lib/sources.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

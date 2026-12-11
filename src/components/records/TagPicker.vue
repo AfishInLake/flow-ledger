@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue';
-import { TAG_PRESETS } from '../../lib/tags.js';
+import { TAG_PRESETS } from '@/lib/tags.js';
 const props = defineProps({ modelValue: { type: Array, default: () => [] } });
 const emit = defineEmits(['update:modelValue']);
 const custom = ref('');

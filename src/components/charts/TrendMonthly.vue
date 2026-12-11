@@ -1,9 +1,9 @@
 <script setup>
 import { computed } from 'vue';
-import StatsCard from '../layout/StatsCard.vue';
+import StatsCard from '@/components/layout/StatsCard.vue';
 import BaseChart from './BaseChart.vue';
-import MonthTable from '../tables/MonthTable.vue';
-import { monthlyOption } from '../../utils/chartOptions.js';
+import MonthTable from '@/components/tables/MonthTable.vue';
+import { monthlyOption } from '@/utils/chartOptions.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

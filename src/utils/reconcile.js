@@ -1,5 +1,5 @@
 import { fmtMoney, round2 } from './format.js';
-import { ledgerOfSource, SOURCE_TEXT } from '../lib/sources.js';
+import { ledgerOfSource, SOURCE_TEXT } from '@/lib/sources.js';
 
 // 银行流水自带联机余额，是最可靠的自校验：上一笔余额 + 本笔金额 = 本笔余额。
 export function auditBankBalance(records) {

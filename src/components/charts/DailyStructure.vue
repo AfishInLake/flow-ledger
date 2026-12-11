@@ -1,10 +1,10 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
-import StatsCard from '../layout/StatsCard.vue';
+import StatsCard from '@/components/layout/StatsCard.vue';
 import BaseChart from './BaseChart.vue';
-import DailyCategoryTable from '../tables/DailyCategoryTable.vue';
-import { dailyStackOption } from '../../utils/chartOptions.js';
-import { fmtMoney } from '../../utils/format.js';
+import DailyCategoryTable from '@/components/tables/DailyCategoryTable.vue';
+import { dailyStackOption } from '@/utils/chartOptions.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

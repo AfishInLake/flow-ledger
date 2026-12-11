@@ -1,4 +1,4 @@
-import { fmtMoney } from '../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 const pct = (share) => `${Math.round(share * 100)}%`;
 

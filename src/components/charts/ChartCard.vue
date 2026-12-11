@@ -1,5 +1,5 @@
 <script setup>
-import SectionCard from '../layout/SectionCard.vue';
+import SectionCard from '@/components/layout/SectionCard.vue';
 
 defineProps({
   title: { type: String, required: true },

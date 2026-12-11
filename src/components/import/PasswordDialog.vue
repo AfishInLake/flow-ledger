@@ -1,6 +1,6 @@
 <script setup>
 import { computed, nextTick, ref, watch } from 'vue';
-import { useDialogA11y } from '../../composables/useDialogA11y.js';
+import { useDialogA11y } from '@/composables/useDialogA11y.js';
 
 // 加密 PDF（如中国银行流水）没有口令时弹出来要口令；口令只在内存里用，不落存档
 const props = defineProps({

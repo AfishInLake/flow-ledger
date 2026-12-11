@@ -1,9 +1,9 @@
 <script setup>
 import { computed, ref, watch } from 'vue';
-import { CATEGORIES } from '../../lib/rules.js';
+import { CATEGORIES } from '@/lib/rules.js';
 const CATEGORY_OPTIONS = CATEGORIES.filter((name) => name !== '退款');
-import { countRuleMatches, matchCategoryRule } from '../../lib/categoryRules.js';
-import { useDialogA11y } from '../../composables/useDialogA11y.js';
+import { countRuleMatches, matchCategoryRule } from '@/lib/categoryRules.js';
+import { useDialogA11y } from '@/composables/useDialogA11y.js';
 
 const props = defineProps({
   open: { type: Boolean, default: false },

@@ -7,7 +7,7 @@ import {
   setBucket,
   DEFAULT_BUCKETS,
   DEFAULT_SUBCATEGORIES,
-} from '../lib/taxonomy.js';
+} from '@/lib/taxonomy.js';
 
 const LS_KEY = 'flow-ledger:taxonomy';
 

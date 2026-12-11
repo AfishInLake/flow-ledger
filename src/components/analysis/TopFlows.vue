@@ -1,10 +1,10 @@
 <script setup>
 import { computed } from 'vue';
-import StatsCard from '../layout/StatsCard.vue';
-import BaseChart from '../charts/BaseChart.vue';
-import { bigBarsOption } from '../../utils/chartOptions.js';
-import { fmtMoney } from '../../utils/format.js';
-import { fmtDay } from '../../lib/period.js';
+import StatsCard from '@/components/layout/StatsCard.vue';
+import BaseChart from '@/components/charts/BaseChart.vue';
+import { bigBarsOption } from '@/utils/chartOptions.js';
+import { fmtMoney } from '@/utils/format.js';
+import { fmtDay } from '@/lib/period.js';
 
 const props = defineProps({
   expense: { type: Array, default: () => [] },

@@ -1,7 +1,7 @@
 <script setup>
-import SectionCard from '../layout/SectionCard.vue';
-import EmptyState from '../feedback/EmptyState.vue';
-import { useViewMode } from '../../composables/useViewMode.js';
+import SectionCard from '@/components/layout/SectionCard.vue';
+import EmptyState from '@/components/feedback/EmptyState.vue';
+import { useViewMode } from '@/composables/useViewMode.js';
 
 defineProps({
   title: { type: String, required: true },

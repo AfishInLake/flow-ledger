@@ -1,6 +1,6 @@
 import { ref } from 'vue';
-import { normalizeCategory } from '../lib/taxonomy.js';
-import { normalizeRules, removeRuleById, upsertRule } from '../lib/categoryRules.js';
+import { normalizeCategory } from '@/lib/taxonomy.js';
+import { normalizeRules, removeRuleById, upsertRule } from '@/lib/categoryRules.js';
 
 const LS_KEY = 'flow-ledger:category-rules';
 

@@ -2,11 +2,11 @@
 import { computed, ref, watch } from 'vue';
 import TagPicker from './TagPicker.vue';
 import CategoryPicker from './CategoryPicker.vue';
-import { useDialogA11y } from '../../composables/useDialogA11y.js';
-import { ruleImpact } from '../../lib/categoryRules.js';
-import { tagEffects } from '../../lib/tags.js';
-import { fmtRecordTime, fmtMoney } from '../../utils/format.js';
-import { sourceText } from '../../lib/sources.js';
+import { useDialogA11y } from '@/composables/useDialogA11y.js';
+import { ruleImpact } from '@/lib/categoryRules.js';
+import { tagEffects } from '@/lib/tags.js';
+import { fmtRecordTime, fmtMoney } from '@/utils/format.js';
+import { sourceText } from '@/lib/sources.js';
 
 const props = defineProps({
   open: { type: Boolean, default: false },

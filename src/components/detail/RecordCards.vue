@@ -1,7 +1,7 @@
 <script setup>
-import EmptyState from '../feedback/EmptyState.vue';
-import { fmtRecordTime, fmtMoney } from '../../utils/format.js';
-import { sourceText } from '../../lib/sources.js';
+import EmptyState from '@/components/feedback/EmptyState.vue';
+import { fmtRecordTime, fmtMoney } from '@/utils/format.js';
+import { sourceText } from '@/lib/sources.js';
 
 defineProps({
   rows: { type: Array, default: () => [] },

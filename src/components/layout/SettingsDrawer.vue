@@ -1,8 +1,8 @@
 <script setup>
 import { computed, reactive, ref, watch } from 'vue';
-import FileChip from '../import/FileChip.vue';
-import { useDialogA11y } from '../../composables/useDialogA11y.js';
-import { PUBLIC_GROUPS } from '../../lib/taxonomy.js';
+import FileChip from '@/components/import/FileChip.vue';
+import { useDialogA11y } from '@/composables/useDialogA11y.js';
+import { PUBLIC_GROUPS } from '@/lib/taxonomy.js';
 
 const props = defineProps({
   open: { type: Boolean, default: false },

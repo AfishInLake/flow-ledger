@@ -1,7 +1,7 @@
 <script setup>
 import OverlapPanel from './OverlapPanel.vue';
 import BalanceAuditPanel from './BalanceAuditPanel.vue';
-import { fmtMoney } from '../../utils/format.js';
+import { fmtMoney } from '@/utils/format.js';
 
 // overlap / audits 都是全量的，不随着上方期间和账本切换变化，所以页面上直接说明这一点。
 defineProps({

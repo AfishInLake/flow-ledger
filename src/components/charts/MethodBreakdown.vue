@@ -1,9 +1,9 @@
 <script setup>
 import { computed } from 'vue';
-import StatsCard from '../layout/StatsCard.vue';
+import StatsCard from '@/components/layout/StatsCard.vue';
 import BaseChart from './BaseChart.vue';
-import RankTable from '../tables/RankTable.vue';
-import { methodPieOption } from '../../utils/chartOptions.js';
+import RankTable from '@/components/tables/RankTable.vue';
+import { methodPieOption } from '@/utils/chartOptions.js';
 
 const props = defineProps({
   rows: { type: Array, default: () => [] },

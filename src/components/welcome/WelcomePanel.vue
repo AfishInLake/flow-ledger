@@ -1,5 +1,5 @@
 <script setup>
-import DropZone from '../import/DropZone.vue';
+import DropZone from '@/components/import/DropZone.vue';
 
 defineProps({
   busy: { type: Boolean, default: false },
