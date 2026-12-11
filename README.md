@@ -4,6 +4,8 @@
 
 > 账单文件只停留在你的内存和浏览器 localStorage 里。仓库里不含任何真实账单、姓名或卡号。
 
+不想装 Node：[Releases](https://github.com/AfishInLake/flow-ledger/releases/latest) 里有打包好的单文件 HTML，下载后双击就能用。
+
 ## 效果
 
 下面这套截图用的是编造的演示账单：人名、卡号、公司、商户全部虚构，金额和日期也是随手写的。

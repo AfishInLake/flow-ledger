@@ -1,0 +1,56 @@
+name: Release
+
+# 打上 v* 标签就重新构建、跑测试，把单文件 HTML 挂到 Release 附件上
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '已存在的 tag，例如 v2.5.0'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # 发布的包必须和测试跑的是同一份代码
+      - run: npm test
+
+      - run: npm run build
+
+      - name: 产物自检
+        run: |
+          set -e
+          test -s 流水账本.html
+          size=$(wc -c < 流水账本.html)
+          echo "单文件大小：$size 字节"
+          # 低于 1MB 基本说明内联没做完；带外部 script src 说明双击打开会白屏
+          test "$size" -gt 1000000
+          ! grep -qE '<script[^>]+src=' 流水账本.html
+
+      - name: 发布 Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          TAG="${{ inputs.tag || github.ref_name }}"
+          ASSET="流水账本-${TAG}.html"
+          cp 流水账本.html "$ASSET"
+          gh release create "$TAG" "$ASSET" \
+            --title "$TAG" \
+            --generate-notes
