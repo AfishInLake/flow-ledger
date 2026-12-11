@@ -1,5 +1,5 @@
 {
-  "name": "bill-analyzer",
+  "name": "flow-ledger",
   "version": "2.5.0",
   "private": true,
   "description": "本地离线的微信 / 支付宝 / 银行流水分析账本：导入账单、分类统计、余额对账与现金流预测",
@@ -21,8 +21,8 @@
     "build": "vite build && node scripts/build-single.mjs",
     "build:dist": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test test/",
-    "test:watch": "node --test --watch test/"
+    "test": "node --test test/*.test.js",
+    "test:watch": "node --test --watch test/*.test.js"
   },
   "dependencies": {
     "echarts": "^6.1.0",
