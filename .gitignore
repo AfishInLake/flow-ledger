@@ -1,0 +1,18 @@
+# 依赖与构建产物
+node_modules/
+dist/
+流水账本.html
+
+# 本地真实账单样本：只保留说明文件
+samples/*
+!samples/README.md
+
+# 过程产物（调试脚本、验证截图、设计/计划文档），只留在本地
+.inspect/
+.verify/
+.superpowers/
+docs/
+
+# 系统与日志
+.DS_Store
+*.log

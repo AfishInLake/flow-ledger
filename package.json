@@ -1,0 +1,36 @@
+{
+  "name": "bill-analyzer",
+  "version": "2.5.0",
+  "private": true,
+  "description": "本地离线的微信 / 支付宝 / 银行流水分析账本：导入账单、分类统计、余额对账与现金流预测",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "keywords": [
+    "bill",
+    "statement",
+    "personal-finance",
+    "vue3",
+    "echarts",
+    "offline"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/build-single.mjs",
+    "build:dist": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test test/",
+    "test:watch": "node --test --watch test/"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "pdfjs-dist": "^4.10.38",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.11",
+    "vite": "^8.3.8"
+  }
+}
