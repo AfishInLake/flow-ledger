@@ -49,7 +49,8 @@ jobs:
         run: |
           set -e
           TAG="${{ inputs.tag || github.ref_name }}"
-          ASSET="流水账本-${TAG}.html"
+          # 附件名必须用 ASCII：GitHub 会把非 ASCII 字符滤掉，中文名会变成 "-v2.5.0.html"
+          ASSET="flow-ledger-${TAG}.html"
           cp 流水账本.html "$ASSET"
           gh release create "$TAG" "$ASSET" \
             --title "$TAG" \
