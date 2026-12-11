@@ -106,10 +106,10 @@ npm run build:dist # 只要 dist/，不做内联
 npm test
 ```
 
-- 220+ 个用例，覆盖解析、分类、统计口径、退款配对、余额对账、预测与导出
+- 222 个用例，覆盖解析、分类、统计口径、退款配对、余额对账、预测与导出
 - 其中一批是真实账单的集成测试。真实账单不进仓库：把导出的文件放进 `samples/`，命名规则见 [samples/README.md](samples/README.md)，或用 `BILL_SAMPLES_DIR` 指向别的目录
 - 缺哪个样本就跳过哪组用例，不影响其他测试；中国银行样本还需 `BOC_PDF_PASSWORD`
-- 没有样本时 `npm test` 仍然全绿（186 通过 / 35 跳过）
+- 没有样本时 `npm test` 仍然全绿（187 通过 / 35 跳过）；装了 python3 + openpyxl 会额外校验导出的 Excel 能被第三方库打开，没装就跳过
 
 ```bash
 # 带真实样本 + 中行口令

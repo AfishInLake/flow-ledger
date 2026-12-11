@@ -9,7 +9,17 @@ import { readZip } from '../src/lib/zip.js';
 import { exportRows } from '../src/lib/stats.js';
 import { csvCell } from '../src/composables/useExport.js';
 
-test('导出的 xlsx 可被 zip 与 openpyxl 读取', async () => {
+// openpyxl 不是项目依赖：本机装了就拿它当第三方校验收，CI 上没有就跳过
+const NO_OPENPYXL = (() => {
+  try {
+    execFileSync('python3', ['-c', 'import openpyxl'], { stdio: 'ignore' });
+    return false;
+  } catch {
+    return '本机没有 python3 + openpyxl，跳过 Excel 兼容性校验';
+  }
+})();
+
+test('导出的 xlsx 用 zip 解开后结构正确', async () => {
   const rows = [
     ['时间', '金额'],
     ['2026-11-22 18:30:16', 18.5],
@@ -18,6 +28,14 @@ test('导出的 xlsx 可被 zip 与 openpyxl 读取', async () => {
   const files = await readZip(bytes.buffer);
   assert.ok(files.has('[Content_Types].xml'));
   assert.ok(files.has('xl/worksheets/sheet1.xml'));
+});
+
+test('导出的 xlsx 可被 openpyxl 读取', { skip: NO_OPENPYXL }, () => {
+  const rows = [
+    ['时间', '金额'],
+    ['2026-11-22 18:30:16', 18.5],
+  ];
+  const bytes = buildXlsx(rows, '账单明细');
 
   const dir = mkdtempSync(join(tmpdir(), 'bill-'));
   const file = join(dir, 'out.xlsx');
